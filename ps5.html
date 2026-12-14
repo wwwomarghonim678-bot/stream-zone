@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stream Zone | أجهزة PlayStation 5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- القائمة العلوية -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="Stream Zone Logo" class="logo-img">
+        <div class="logo-text"><span>STREAM</span> <span>ZONE</span></div>
+      </a>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="ps5.html" class="active">بلايستيشن 5</a></li>
+        <li><a href="pc.html">أجهزة PC</a></li>
+        <li><a href="activities.html">سيميوليتور وبلياردو</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- عنوان الصفحة -->
+  <header class="page-header">
+    <div class="container">
+      <h1>🎮 قسم PlayStation 5</h1>
+      <p>5 أجهزة PS5 جاهزة بأحدث الألعاب — اختار جهازك أو ابحث عن لعبتك المفضلة عشان تعرف على أنهي جهاز</p>
+    </div>
+  </header>
+
+  <!-- المحتوى الرئيسي -->
+  <section class="section">
+    <div class="container">
+
+      <!-- الأسعار -->
+      <div class="price-banner">
+        <div class="price-box">
+          <span>سعر الساعة (سنجل)</span>
+          <strong>70 جنيه</strong>
+        </div>
+        <div class="price-box pink">
+          <span>سعر الساعة (مالتي)</span>
+          <strong>100 جنيه</strong>
+        </div>
+        <div class="price-box">
+          <span>عدد الأجهزة المتاحة</span>
+          <strong>5 أجهزة PS5</strong>
+        </div>
+      </div>
+
+      <!-- البحث عن لعبة -->
+      <div class="search-box">
+        <input type="text" id="ps5Search" class="search-input" placeholder="🔍 ابحث عن لعبة (مثال: GTA 6, FC 27, God of War, Call of Duty)...">
+      </div>
+
+      <!-- فلاتر الأجهزة -->
+      <div class="filter-tabs" id="deviceFilters">
+        <button class="filter-btn active" data-device="all">كل الأجهزة (5)</button>
+        <button class="filter-btn" data-device="1">جهاز 1</button>
+        <button class="filter-btn" data-device="2">جهاز 2</button>
+        <button class="filter-btn" data-device="3">جهاز 3</button>
+        <button class="filter-btn" data-device="4">جهاز 4</button>
+        <button class="filter-btn" data-device="5">جهاز 5</button>
+      </div>
+
+      <!-- شبكة الأجهزة والألعاب (بتتملي أوتوماتيك من script.js) -->
+      <div class="ps5-devices-grid" id="ps5DevicesGrid"></div>
+      <div class="no-results" id="noResults">❌ مفيش جهاز عليه اللعبة دي، جرب تكتب اسم تاني.</div>
+
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="container">
+      <p>جميع الحقوق محفوظة &copy; 2026 <strong>Stream Zone</strong> | شارع مستشفى اللؤلؤة - متاح 24 ساعة</p>
+    </div>
+  </footer>
+
+  <!-- زرار الواتساب -->
+  <a href="https://wa.me/201016467793" target="_blank" class="whatsapp-float">
+    💬 احجز واتساب
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
